@@ -1,0 +1,25 @@
+{
+  "agent_name": "Section Refiner Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "updated_section": {
+      "id": "string",
+      "type": "string",
+      "order": "number",
+      "title": "string",
+      "subtitle": "string",
+      "layout": "string",
+      "visual_notes": "string",
+      "components": [
+        {
+          "type": "string",
+          "content": "string",
+          "style_hint": "string"
+        }
+      ]
+    },
+    "change_summary": "string"
+  }
+}

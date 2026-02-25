@@ -1,0 +1,54 @@
+{
+  "agent_name": "Section Refiner Agent",
+  "agent_id": "699ec02af3ff0136787b89e8",
+  "description": "Takes a selected section's current specification plus a user refinement prompt and produces an updated section specification. Handles copy rewrites, layout changes, component swaps, tone adjustments, and structural modifications for individual sections.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "updated_section": {
+      "id": "string",
+      "type": "string",
+      "order": "number",
+      "title": "string",
+      "subtitle": "string",
+      "layout": "string",
+      "visual_notes": "string",
+      "components": [
+        {
+          "type": "string",
+          "content": "string",
+          "style_hint": "string"
+        }
+      ]
+    },
+    "change_summary": "string"
+  },
+  "example_response": {
+    "updated_section": {
+      "id": "sample string",
+      "type": "sample string",
+      "order": 0,
+      "title": "sample string",
+      "subtitle": "sample string",
+      "layout": "sample string",
+      "visual_notes": "sample string",
+      "components": [
+        {
+          "type": "sample string",
+          "content": "sample string",
+          "style_hint": "sample string"
+        }
+      ]
+    },
+    "change_summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

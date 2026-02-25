@@ -1,0 +1,68 @@
+{
+  "agent_name": "Page Design Generator Agent",
+  "agent_id": "699ec02a3d118ff83353feec",
+  "description": "Takes a natural language website/landing page description and generates a complete structured page specification including sections (hero, features, pricing, testimonials, footer, etc.), component types, layout structure, placeholder copy, and visual direction notes.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "sections": [
+      {
+        "id": "string",
+        "type": "string",
+        "order": "number",
+        "title": "string",
+        "subtitle": "string",
+        "layout": "string",
+        "visual_notes": "string",
+        "components": [
+          {
+            "type": "string",
+            "content": "string",
+            "style_hint": "string"
+          }
+        ]
+      }
+    ],
+    "page_meta": {
+      "page_type": "string",
+      "tone": "string",
+      "color_direction": "string",
+      "typography_notes": "string"
+    }
+  },
+  "example_response": {
+    "sections": [
+      {
+        "id": "sample string",
+        "type": "sample string",
+        "order": 0,
+        "title": "sample string",
+        "subtitle": "sample string",
+        "layout": "sample string",
+        "visual_notes": "sample string",
+        "components": [
+          {
+            "type": "sample string",
+            "content": "sample string",
+            "style_hint": "sample string"
+          }
+        ]
+      }
+    ],
+    "page_meta": {
+      "page_type": "sample string",
+      "tone": "sample string",
+      "color_direction": "sample string",
+      "typography_notes": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

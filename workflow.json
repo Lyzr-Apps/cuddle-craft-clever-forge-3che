@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+    {"id": "page_design_agent", "type": "Agent", "label": "Page Design Generator Agent", "nodeCategory": "agent"},
+    {"id": "section_refiner_agent", "type": "Agent", "label": "Section Refiner Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "page_design_agent"},
+    {"source": "page_design_agent", "target": "section_refiner_agent"},
+    {"source": "section_refiner_agent", "target": "output_node"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "page_design_generator": {
+      "agent_id": "699ec02a3d118ff83353feec",
+      "name": "Page Design Generator Agent"
+    },
+    "section_refiner": {
+      "agent_id": "699ec02af3ff0136787b89e8",
+      "name": "Section Refiner Agent"
+    }
+  }
+}
